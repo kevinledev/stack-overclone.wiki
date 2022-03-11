@@ -59,9 +59,12 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `chirp_id` references `chirps`
++ `question_id` references `questions`
++ `answer_id` references `answers`
 + index on `[:question_id, :user_id], unique: true`
++ index on `[:answer_id, :user_id], unique: true`
 + `belongs_to question`
++ `belongs_to answer`
 + `belongs_to user`
 
 Ask Questions

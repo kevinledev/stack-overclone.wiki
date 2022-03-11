@@ -9,14 +9,12 @@
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
-
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many questions`
-+ `has_many upvoted_questions`
++ `has_many answers`
++ `has_many upvoted_answers`
 <br>
 
 ## `questions`
@@ -25,7 +23,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `asker _id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -55,14 +53,15 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `question_id`     | integer   | not null, indexed, foreign key |               
+| `question_id`     | integer   | not null, indexed, foreign key |      
+| `is_upvote`       | boolean   | not null                       |         
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
 + `question_id` references `questions`
 + index on `[:question_id, :user_id], unique: true`
-+ `belongs_to question`
++ `belongs_to answer`
 + `belongs_to upvoting_user`
- * only upvotes on questions for now - integrating upvotes for answers later *
+ * only upvotes on answers for now - integrating upvotes for questions later *
 

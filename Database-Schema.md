@@ -14,7 +14,7 @@
 + index on `session_token, unique: true`
 + `has_many questions`
 + `has_many answers`
-+ `has_many upvoted_answers`
++ `has_many answers_voted_on`
 <br>
 
 ## `questions`
@@ -47,21 +47,20 @@
 + `question_id` references `questions`
 + `belongs_to answerer` 
 + `belongs_to question`
+<br>
 
 ## `upvotes`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
+| `voter_id`        | integer   | not null, indexed, foreign key |
 | `question_id`     | integer   | not null, indexed, foreign key |      
 | `is_upvote`       | boolean   | not null                       |         
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
 + `is_upvote: true` = upvote, `false` = downvote
-+ `user_id` references `users`  
++ `voter_id` references `users`  
 + `question_id` references `questions`
-+ index on `[:question_id, :user_id], unique: true`
++ index on `[:question_id, :voter_id], unique: true`
 + `belongs_to answer`
-+ `belongs_to upvoting_user`
++ `belongs_to voter`
  * only upvotes on answers for now - integrating upvotes for questions later *
 

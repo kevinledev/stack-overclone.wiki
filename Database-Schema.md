@@ -18,6 +18,8 @@
 + `has_many upvotes`
 
 
+
+
 ## `questions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|

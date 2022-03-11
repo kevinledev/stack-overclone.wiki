@@ -54,7 +54,7 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `question_id`     | integer   | not null, indexed, foreign key |             
+| `question_id`     | integer   | not null, indexed, foreign key |               
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -62,13 +62,8 @@
 + `question_id` references `questions`
 + `answer_id` references `answers`
 + index on `[:question_id, :user_id], unique: true`
-+ index on `[:answer_id, :user_id], unique: true`
 + `belongs_to question`
 + `belongs_to answer`
 + `belongs_to user`
-
-Ask Questions
-Answer Questions
-Search for Questions
-Upvote / Downvote Answer
+ * only upvotes on questions for now - integrating upvotes for answers later *
 

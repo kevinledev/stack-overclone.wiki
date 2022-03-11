@@ -16,8 +16,8 @@
 + index on `session_token, unique: true`
 + `has_many questions`
 + `has_many upvotes`
-
 <br>
+
 ## `questions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|

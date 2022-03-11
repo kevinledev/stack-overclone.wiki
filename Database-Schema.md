@@ -16,7 +16,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many questions`
-+ `has_many upvotes`
++ `has_many upvoted_questions`
 <br>
 
 ## `questions`
@@ -47,7 +47,7 @@
 | `updated_at`         | datetime  | not null                       |
 + `author_id` references `users`
 + `question_id` references `questions`
-+ `belongs_to user` 
++ `belongs_to author` 
 + `belongs_to question`
 
 ## `upvotes`
@@ -63,6 +63,6 @@
 + `question_id` references `questions`
 + index on `[:question_id, :user_id], unique: true`
 + `belongs_to question`
-+ `belongs_to user`
++ `belongs_to upvoting_user`
  * only upvotes on questions for now - integrating upvotes for answers later *
 

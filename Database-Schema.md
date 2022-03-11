@@ -23,13 +23,13 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `body`               | string    | not null                       |
-| `asker _id`          | integer   | not null, indexed, foreign key |
+| `asker_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` references `users`
-+ index on `author_id`
-+ `belongs_to author`
++ `asker_id` references `users`
++ index on `asker_id`
++ `belongs_to asker`
 + `has_many answers`
 <br>
 
@@ -39,13 +39,13 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `answerer_id`        | integer   | not null, indexed, foreign key |
 | `question_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
-+ `author_id` references `users`
++ `answerer_id` references `users`
 + `question_id` references `questions`
-+ `belongs_to author` 
++ `belongs_to answerer` 
 + `belongs_to question`
 
 ## `upvotes`
@@ -57,7 +57,7 @@
 | `is_upvote`       | boolean   | not null                       |         
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-
++ `is_upvote: true` = upvote, `false` = downvote
 + `user_id` references `users`  
 + `question_id` references `questions`
 + index on `[:question_id, :user_id], unique: true`

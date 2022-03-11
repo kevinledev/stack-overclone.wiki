@@ -49,7 +49,7 @@
 + `belongs_to question`
 <br>
 
-## `upvotes`
+## `votes`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |

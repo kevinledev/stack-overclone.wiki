@@ -60,10 +60,8 @@
 
 + `user_id` references `users`  
 + `question_id` references `questions`
-+ `answer_id` references `answers`
 + index on `[:question_id, :user_id], unique: true`
 + `belongs_to question`
-+ `belongs_to answer`
 + `belongs_to user`
  * only upvotes on questions for now - integrating upvotes for answers later *
 

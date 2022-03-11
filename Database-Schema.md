@@ -34,6 +34,17 @@
 + `belongs_to author`
 <br>
 
+## `answers`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `title`              | string    | not null                       |
+| `body`               | string    | not null                       |
+| `author_id`          | integer   | not null, indexed, foreign key |
+| `question_id`          | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
 ## `upvotes`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|

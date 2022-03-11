@@ -44,8 +44,10 @@
 | `question_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
++ `author_id` references `users`
++ `question_id` references `questions`
 + `belongs_to user` 
-+
++ `belongs_to question`
 
 ## `upvotes`
 | column name       | data type | details                        |

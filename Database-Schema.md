@@ -11,6 +11,13 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
++ index on `username, unique: true`
++ index on `email, unique: true`
++ index on `session_token, unique: true`
++ `has_many questions`
++ `has_many upvotes`
+
+
 
 Ask Questions
 Answer Questions

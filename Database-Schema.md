@@ -12,7 +12,7 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many questions`
++ `has_many asked_questions`
 + `has_many answers`
 + `has_many answers_voted_on`
 <br>

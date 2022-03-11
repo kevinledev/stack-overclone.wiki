@@ -44,6 +44,8 @@
 | `question_id`        | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
++ `belongs_to user` 
++
 
 ## `upvotes`
 | column name       | data type | details                        |
@@ -56,8 +58,8 @@
 
 + `user_id` references `users`  
 + `chirp_id` references `chirps`
-+ index on `[:chirp_id, :user_id], unique: true`
-+ `belongs_to chirp`
++ index on `[:question_id, :user_id], unique: true`
++ `belongs_to question`
 + `belongs_to user`
 
 Ask Questions

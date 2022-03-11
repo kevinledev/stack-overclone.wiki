@@ -17,6 +17,7 @@
 + `has_many questions`
 + `has_many upvotes`
 
+
 ## `questions`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|

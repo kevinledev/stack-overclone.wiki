@@ -13,7 +13,7 @@ sample
         id: 22,
         username: "Clone22",
         email: "clone2@kevinle.com"
-      }
+      },
       33: {
         id: 33,
         username: "Clone33",
@@ -32,7 +32,14 @@ sample
         askerId: 11
         title: "How do I make a website clone?",
         body: "Not sure where to start for a website clone. What does everyone think?",
-        },
+      },
+      3: {
+        id: 1,
+        askerId: 11
+        title: "How do I make a website clone?",
+        body: "Not sure where to start for a website clone. What does everyone think?",
+      }
+    }
     answers: {},
     votes: {}
   }

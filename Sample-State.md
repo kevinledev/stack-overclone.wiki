@@ -31,7 +31,8 @@ sample
         id: 2,
         askerId: 22,
         title: "Ruby or Javascript as a first language?",
-        body: "Hello Stack Overclones. I want to pick up coding. I am reading that it is recommended that I learn Ruby or Javascript as my first language. Which of those two would you recommend?",
+        body: "Hello Stack Overclones. I want to pick up coding. I am reading that it is recommended that 
+               I learn Ruby or Javascript as my first language. Which of those two would you recommend?",
       },
       3: {
         id: 3,

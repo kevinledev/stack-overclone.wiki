@@ -30,8 +30,8 @@ sample
       2: {
         id: 2,
         askerId: 22,
-        title: "Should I learn Ruby or Javascript?",
-        body: "People always recommend I learn Ruby or Javascript as my first language. Which of those two 
+        title: "Ruby or Javascript as a first language?",
+        body: "Hello Stack Overclones. I want to pick up coding. I am reading that it is recommended that I learn Ruby or Javascript as my first language. Which of those two 
                would you recommend?",
       },
       3: {

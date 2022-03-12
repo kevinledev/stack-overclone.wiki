@@ -6,8 +6,18 @@ sample
     users: {
       1: {
         id: 1,
-        username: "Kevin",
-        
+        username: "Clone1",
+        email: "clone1@kevinle.com"
+      },
+      2: {
+        id: 2,
+        username: "Clone2",
+        email: "clone2@kevinle.com"
+      }
+      3: {
+        id: 3,
+        username: "Clone3",
+        email: "clone3@kevinle.com"
       }
     },
     questions: {},

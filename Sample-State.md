@@ -28,18 +28,18 @@ sample
         body: "Not sure where to start for a website clone. What does everyone think?",
       },
       2: {
-        id: 1,
-        askerId: 11
-        title: "How do I make a website clone?",
-        body: "Not sure where to start for a website clone. What does everyone think?",
+        id: 2,
+        askerId: 22,
+        title: "Should I learn Ruby or Javascript?",
+        body: "People always recommend I learn Ruby or Javascript as my first language. Which of those two would you recommend?",
       },
       3: {
-        id: 1,
-        askerId: 11
+        id: 3,
+        askerId: 33,
         title: "How do I make a website clone?",
         body: "Not sure where to start for a website clone. What does everyone think?",
       }
-    }
+    },
     answers: {},
     votes: {}
   }

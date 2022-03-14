@@ -41,8 +41,20 @@ sample
         body: "Not sure where to start for a website clone. What does everyone think?",
       }
     },
-    answers: {},
-    votes: {}
+  answers: {},
+  votes: {
+    1: {
+      id: 1,
+      voter_id: 22,
+      question_id: 1,
+      isUpvote: false
+    },
+    2: { 
+      id: 2,
+      voter_id: 11,
+      isUpvote: true
+    }
+  }
   }
   ui: {
      loading: true/false

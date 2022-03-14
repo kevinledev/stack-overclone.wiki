@@ -51,6 +51,6 @@ sample
      login: ["Incorrect username/password combination"],
      question_form: ["Question body cannot be blank"],
    },
-  session: { currentUserId: 10 }
+  session: { currentUserId: 11 }
 }
 ```

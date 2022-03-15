@@ -13,11 +13,14 @@ Backend Routes
 + `DELETE /api/session` - logout
 
 ## `questions`
-+ `GET /api/questions` - returns questions
-+ `GET /api/questions/:id` - returns specific question
-+ `POST /api/questions` - create(ask) a question
-+ `PATCH /api/questions/:id` - edit(update) a question
-+ `DELETE /api/questions/:id` - remove a question
++ `GET /api/questions` - display page of all questions
++ `GET /api/questions/:id` - display page of one specific question
++ `POST /api/questions` - user will create(ask) a question
++ `PATCH /api/questions/:id` - edit question text (only if the current user is the asker)
++ `DELETE /api/questions/:id` - delete question (only if the current user is the asker)
+
+## `answers`
++ `GET /api/answers/:`
 
 ## `votes`
 + `POST /api/votes` - upvote or downvote a question

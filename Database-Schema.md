@@ -37,7 +37,6 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null                       |
 | `body`               | string    | not null                       |
 | `answerer_id`        | integer   | not null, indexed, foreign key |
 | `question_id`        | integer   | not null, indexed, foreign key |

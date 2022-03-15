@@ -23,7 +23,7 @@ sample
     questions: {
       1: {
         id: 1,
-        askerId: 11
+        askerId: 11,
         title: "How do I make a website clone?",
         body: "Not sure where to start for a website clone. What does everyone think?",
       },
@@ -55,7 +55,7 @@ sample
         isUpvote: true
       }
     }
-  }
+  },
   ui: {
      loading: true/false
    },

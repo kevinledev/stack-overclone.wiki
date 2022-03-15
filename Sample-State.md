@@ -41,7 +41,20 @@ sample
         body: "Not sure where to start for a website clone. What does everyone think?",
       }
     },
-    answers: {},
+    answers: {
+      1: {
+        id: 1,
+        questionId: 1,
+        answererId: 22,
+        body: "App Academy Open has a great guide on building a website clone - I recommend checking that out."
+      },
+      2: {
+        id: 2
+      },
+      3: {
+        id: 3
+      }
+    },
     votes: {
       1: {
         id: 1,

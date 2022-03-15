@@ -14,7 +14,11 @@
 - `/signup` - signup page
   - `SessionForm`
 
-- `/users` - `SHOW` page of all users
+- `/users` - `INDEX` page of all users
+
+- `/users/:userId` - `SHOW` page of specific user
+
+- `/users/:userId/edit` - `EDIT` user data (only for the profile of the current user)
 
 - `/questions` - `INDEX` of all questions
   - `QuestionIndex`
@@ -26,7 +30,6 @@
 - `questions/new` - `CREATE` a question (ask a question)
   - `QuestionForm` 
     - form action changes depending on frontend route
-
 
 - `questions/:questionId/edit` - `EDIT` question text (only for the question asker)
   - `QuestionForm` 

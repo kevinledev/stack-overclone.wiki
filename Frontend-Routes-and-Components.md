@@ -27,9 +27,20 @@
   - `QuestionForm` 
     - form action changes depending on frontend route
 
+
+<div class="panel panel-gitlab-orange">
+**Heading**
+{: .panel-heading}
+<div class="panel-body">
+
 - `questions/:questionId/edit` - `EDIT` question text (only for the question asker)
   - `QuestionForm` 
     - form action changes depending on frontend route
+
+</div>
+</div>
+
+
 
 
 

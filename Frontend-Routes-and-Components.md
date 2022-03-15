@@ -1,3 +1,4 @@
+## Frontend Routes
 - `/` - landing page
 
 - `/login` - login page

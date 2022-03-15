@@ -15,10 +15,13 @@
   - `SessionForm`
 
 - `/users` - `INDEX` page of all users
+  - `UserIndex`
 
 - `/users/:userId` - `SHOW` page of specific user
+  - `UserProfile`
 
 - `/users/:userId/edit` - `EDIT` user data (only for the profile of the current user)
+  - `UserProfileForm`
 
 - `/questions` - `INDEX` of all questions
   - `QuestionIndex`

@@ -38,8 +38,8 @@ sample
         id: 3,
         askerId: 33,
         title: "How do I slice into an array in Ruby?",
-        body: "I am trying to get the 3rd element in my array: arr = [232, 94, 54]. How do I pull the 3rd data 
-               point 54 and save it as a variable?",
+        body: "I am trying to get the 3rd element in my array: arr = [232, 94, 54]. How do I pull the 3rd 
+               data point 54 and save it as a variable?",
       }
     },
     answers: {

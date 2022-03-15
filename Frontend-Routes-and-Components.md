@@ -1,3 +1,10 @@
+## Components
+- `Root`
+  - `App`
+    - `Nav`
+    - `Content`
+    - `Footer`
+
 ## Frontend Routes
 - `/` - landing page
 

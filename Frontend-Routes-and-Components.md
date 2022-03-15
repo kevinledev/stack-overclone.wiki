@@ -1,3 +1,3 @@
-- `/`  -  landing page
-- `/login` login page
+- `/` - landing page
+- `/login` - login page
   - `SessionForm`

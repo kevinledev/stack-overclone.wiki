@@ -19,4 +19,7 @@ Backend Routes
 + `PATCH /api/questions/:id` - edit(update) a question
 + `DELETE /api/questions/:id` - remove a question
 
+## `votes`
++ `POST /api/votes` - upvote or downvote a question
++ `DELETE /api/votes/:id` - undo upvote/downvote
  

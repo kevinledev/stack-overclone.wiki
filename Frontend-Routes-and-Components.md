@@ -19,6 +19,12 @@
     - `QuestionIndexItem`
 
 - `/questions/:questionId` - `SHOW` page of a specific question
-  - `QuestionShow`
+  - `QuestionThread`
+
+- `questions/new` - `CREATE` a question (ask a question)
+ - `QuestionForm`
+
+- `questions/:questionId/edit` - `EDIT` question text
+ - `QuestionForm`
 
 

@@ -6,4 +6,4 @@
 - `/signup` - signup page
   - `SessionForm`
 
-- `/questions` - INDEX of all questions
+- `/questions` - `INDEX` of all questions

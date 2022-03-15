@@ -7,7 +7,7 @@
  + Users can't use certain features without logging in (creating questions & answers)
 
 ## 3. Production README (estimated 1 day)
-4. Ask Questions
+## 4. Ask Questions
   + 
 ## 5. Answer Questions
 ## 6. Search for Questions

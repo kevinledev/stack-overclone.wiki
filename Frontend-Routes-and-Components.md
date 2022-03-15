@@ -20,6 +20,7 @@
 
 - `/questions/:questionId` - `SHOW` page of a specific question
   - `QuestionThread`
+    - `QuestionIndexItem`
 
 - `questions/new` - `CREATE` a question (ask a question)
   - `QuestionForm`

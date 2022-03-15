@@ -37,8 +37,9 @@ sample
       3: {
         id: 3,
         askerId: 33,
-        title: "How do I make a website clone?",
-        body: "Not sure where to start for a website clone. What does everyone think?",
+        title: "How do I slice into an array in Ruby?",
+        body: "I am trying to get the 3rd element in my array: arr = [232, 94, 54]. How do I pull the 3rd data 
+               point 54 and save it as a variable?",
       }
     },
     answers: {
@@ -46,13 +47,20 @@ sample
         id: 1,
         questionId: 1,
         answererId: 22,
-        body: "App Academy Open has a great guide on building a website clone - I recommend checking that out."
+        body: "App Academy Open has a great guide on building a website clone."
       },
       2: {
-        id: 2
+        id: 2,
+        questionId: 1,
+        answererId: 33,
+        body: "Why clone a website? Just make a new billion dollar website from scratch."
       },
       3: {
-        id: 3
+        id: 3,
+        questionId: 3,
+        answererId: 11,
+        body: "To get the third element, you want to key into the array at index 2 (because Ruby indices 
+               start at 0). Then storing it into a variable, you can do third_ele = array[2]."
       }
     },
     votes: {

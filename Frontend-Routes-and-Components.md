@@ -24,7 +24,9 @@
 - `questions/new` - `CREATE` a question (ask a question)
   - `QuestionForm`
 
-- `questions/:questionId/edit` - `EDIT` question text
+- `questions/:questionId/edit` - `EDIT` question text (only for the question asker)
   - `QuestionForm`
+
+
 
 

@@ -20,7 +20,9 @@ Backend Routes
 + `DELETE /api/questions/:id` - delete question (only if the current user is the asker)
 
 ## `answers`
-+ `GET /api/answers/:`
++ `POST /api/answers` - user will create an answer (answer a question)
++ `PATCH /api/questions/:id` - edit answer text (only if the current user is the answerer)
++ `DELETE /api/questions/:id` - delete answer (only if the current user is the answerer)
 
 ## `votes`
 + `POST /api/votes` - upvote or downvote a question

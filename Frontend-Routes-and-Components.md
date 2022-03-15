@@ -1,2 +1,2 @@
-`/` landing page
-`/login` login
++ `/` landing page
++ `/login` login

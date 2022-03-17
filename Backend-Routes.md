@@ -8,6 +8,7 @@ Backend Routes
 + `GET /api/users` - returns all users information
 + `GET /api/users/:id` - returns information for a specific user
 + `POST /api/users` - signup
++ `PATCH` /api/users/:id - edit information for a specific user (only if the user is the current user)
 
 ## `session`
 + `POST /api/session` - login

@@ -5,7 +5,7 @@ Backend Routes
 
 ## API Endpoints
 ## `users`
-+ `GET /api/users` - returns user information of displayed questions
++ `GET /api/users` - returns all users information
 + `POST /api/users` - signup
 
 ## `session`

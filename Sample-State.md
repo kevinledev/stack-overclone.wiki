@@ -1,4 +1,24 @@
-
+## State Shape
+```js
+{
+  entities: {
+    users: {},
+    questions: {},
+    answers: {},
+    votes: {}
+  },
+  session: {
+    currentUserId: _
+  },
+  errors: {
+    login: [''],
+    question_form: [''],
+  },
+  ui: {
+    loading: t/f
+  }
+}
+```
 
 ## Example State 
 ```js

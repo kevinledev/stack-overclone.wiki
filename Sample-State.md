@@ -11,7 +11,7 @@
     currentUserId: #
   },
   errors: {
-    login: [''],
+    auth: [''],
     question_form: [''],
   },
   ui: {

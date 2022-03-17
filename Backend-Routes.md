@@ -6,6 +6,7 @@ Backend Routes
 ## API Endpoints
 ## `users`
 + `GET /api/users` - returns all users information
++ `GET /api/users/:id` - returns information for a specific user
 + `POST /api/users` - signup
 
 ## `session`

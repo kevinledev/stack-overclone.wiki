@@ -15,7 +15,7 @@
     question_form: [''],
   },
   ui: {
-    loading: t/f
+    loading: true/false
   }
 }
 ```

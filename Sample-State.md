@@ -8,7 +8,7 @@
     votes: {}
   },
   session: {
-    currentUserId: x
+    currentUserId: #
   },
   errors: {
     login: [''],

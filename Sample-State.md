@@ -87,13 +87,13 @@
     votes: {
       1: {
         id: 1,
-        voter_id: 22,
-        question_id: 1,
+        voterId: 22,
+        questionId: 1,
         isUpvote: false
       },
       2: { 
         id: 2,
-        voter_id: 11,
+        voterId: 11,
         isUpvote: true
       }
     }
@@ -102,8 +102,8 @@
      loading: true/false
    },
   errors: {
-     login: ["Incorrect username/password combination"],
-     question_form: ["Question body cannot be blank"],
+     auth: ["The email or password is incorrect."],
+     questionForm: ["Question body cannot be blank"],
    },
   session: { currentUserId: 11 }
 }

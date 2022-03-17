@@ -12,7 +12,7 @@
   },
   errors: {
     auth: [''],
-    question_form: [''],
+    questionForm: [''],
   },
   ui: {
     loading: t / f

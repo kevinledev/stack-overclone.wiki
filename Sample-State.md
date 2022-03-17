@@ -8,14 +8,14 @@
     votes: {}
   },
   session: {
-    currentUserId: _
+    currentUserId: x
   },
   errors: {
     login: [''],
     question_form: [''],
   },
   ui: {
-    loading: true/false
+    loading: t / f
   }
 }
 ```

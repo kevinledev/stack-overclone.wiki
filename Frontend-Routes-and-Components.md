@@ -11,10 +11,10 @@
 - `/` - landing page
 
 - `/login` - login page
-  - `SessionForm`
+  - `LoginForm`
 
 - `/signup` - signup page
-  - `SessionForm`
+  - `SignupForm`
 
 - `/users` - `INDEX` page of all users
   - `UserIndex`

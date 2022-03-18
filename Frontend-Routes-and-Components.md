@@ -3,6 +3,7 @@
   - `App`
     - `Nav`
       - `Search`
+      - `Greeting`
     - `Content`
     - `Footer`
 

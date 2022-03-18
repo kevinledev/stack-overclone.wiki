@@ -2,6 +2,7 @@
 - `Root`
   - `App`
     - `Nav`
+      - `Search`
     - `Content`
     - `Footer`
 

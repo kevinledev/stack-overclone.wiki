@@ -16,14 +16,15 @@ Backend Routes
 
 ## `questions`
 + `GET /api/questions` - display page of all questions
-+ `GET /api/questions/:id` - display page of one specific question
++ `GET /api/questions/:question_id` - display page of one specific question
 + `POST /api/questions` - user will create(ask) a question
-+ `PATCH /api/questions/:id` - edit question text (only if the current user is the asker)
-+ `DELETE /api/questions/:id` - delete question (only if the current user is the asker)
++ `PATCH /api/questions/:question_id` - edit question text (only if the current user is the asker)
++ `DELETE /api/questions/:question_id` - delete question (only if the current user is the asker)
 
 ## `answers`
++ `GET /api/questions/:question_id/answers` - display answers for a given question
 + `POST /api/answers` - user will create an answer (answer a question)
-+ `PATCH /api/questions/:id` - edit answer text (only if the current user is the answerer)
++ `PATCH /api/answers/:id` - edit answer text (only if the current user is the answerer)
 + `DELETE /api/questions/:id` - delete answer (only if the current user is the answerer)
 
 ## `votes`

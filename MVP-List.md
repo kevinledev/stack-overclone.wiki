@@ -18,8 +18,7 @@
   + the answerer can edit his/her answer
 
 ## 5. Search for Questions (estimated 2 days)
-  + users can search for questions and answers
-  + also search for userId (can be asker/answerer)
+  + users can search for questions
 
 ## 6. Upvote / Downvote (estimated 1 day)
   + votes apply to both questions and answers

@@ -10,10 +10,12 @@
 ## 3. Ask Questions (estimated 2 days)
   + user asks a question
   + any user(including the asker) can answer the question
+  + the asker can edit his/her question
 
 ## 4. Answer Questions (estimated 2 days)
   + any user can answer the question
   + the answers will be associated with the questions table by foreign key question_id
+  + the answerer can edit his/her answer
 
 ## 5. Search for Questions (estimated 2 days)
   + users can search for questions and answers

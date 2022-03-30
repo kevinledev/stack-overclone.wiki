@@ -55,9 +55,10 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `voter_id`        | integer   | not null, indexed, foreign key |
-| `question_id`     | integer   | not null, indexed, foreign key |      
-| `is_upvote`       | boolean   | not null                       |         
-+ `is_upvote: true` = upvote, `false` = downvote
+| `voteable_id`     | integer   | not null, indexed, foreign key |      
+| `voteable_type`   | string    | not null                       |    
+| `value`           | integer   | not null                       |           
++ `value: 1` = upvote, `-1` = downvote
 + `voter_id` references `users`  
 + `question_id` references `questions`
 + index on `[:question_id, :voter_id], unique: true`

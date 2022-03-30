@@ -57,12 +57,13 @@
 | `voter_id`        | integer   | not null, indexed, foreign key |
 | `voteable_id`     | integer   | not null, indexed, foreign key |      
 | `voteable_type`   | string    | not null                       |    
-| `value`           | integer   | not null                       |           
-+ `value: 1` = upvote, `-1` = downvote
+| `value`           | integer   | not null                       |         
++ `value: 1` = upvote, `value: -1` = downvote
 + `voter_id` references `users`  
-+ `question_id` references `questions`
-+ index on `[:question_id, :voter_id], unique: true`
-+ `belongs_to answer`
++ `voteable_id` references `questions` or `answers`
++ `voteable_type` polymorphic association: can apply to "Question" or "Answer"
++ index on `[:voteable, :voter_id], unique: true`
++ `belongs_to voteable, polymorphic: true`
 + `belongs_to voter`
  * only upvotes on answers for now - integrating upvotes for questions later *
 

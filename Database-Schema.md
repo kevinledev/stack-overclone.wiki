@@ -65,5 +65,4 @@
 + index on `[:voteable, :voter_id], unique: true`
 + `belongs_to voteable, polymorphic: true`
 + `belongs_to voter`
- * only upvotes on answers for now - integrating upvotes for questions later *
 
